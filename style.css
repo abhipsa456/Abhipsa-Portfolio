@@ -354,3 +354,74 @@ footer {
         line-height: 1.8;
     }
 }
+
+/* ========================================
+   HEADER & NAVIGATION REFINEMENT
+======================================== */
+
+header {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: nowrap;
+    padding: 22px 8%;
+    min-height: 75px;
+}
+
+header h1 {
+    font-size: 22px;
+    font-weight: 800;
+    letter-spacing: -1px;
+    margin: 0;
+    flex-shrink: 0;
+}
+
+header nav {
+    margin-left: auto;
+}
+
+nav ul {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 32px;
+    list-style: none;
+}
+
+nav ul li a {
+    font-size: 13px;
+    font-weight: 500;
+    text-decoration: none;
+    color: #555;
+    transition: color 0.3s ease;
+}
+
+nav ul li a:hover {
+    color: #000;
+}
+
+/* Bring the introduction slightly closer */
+#home {
+    min-height: 65vh;
+    padding-top: 65px;
+    padding-bottom: 65px;
+}
+
+/* Mobile navigation */
+@media (max-width: 700px) {
+    header {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    header nav {
+        margin-left: 0;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+}
